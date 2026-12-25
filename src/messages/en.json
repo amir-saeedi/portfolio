@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Frontend Developer",
+    "headline": "Turning ideas into modern web experiences",
+    "intro": "I'm Amir Saeedi, a Frontend Developer with around 4 years of experience building web applications using React, Next.js, and TypeScript. Throughout my career, I've worked on a variety of products, from online platforms and administrative dashboards to corporate websites and interactive applications. I focus on creating modern, performant, and scalable user interfaces while paying close attention to user experience and product requirements.",
+    "cta": "Get in touch",
+    "resume": "Download resume",
+    "available": "Open to new opportunities"
+  },
+  "about": {
+    "label": "A little about me",
+    "title": "Clean code. Seamless experiences.",
+    "body": "Throughout my professional journey, I have worked on products ranging from online learning platforms to corporate websites and map-based experiences. I focus on building maintainable, responsive and scalable interfaces while collaborating effectively with product and design teams.",
+    "stats": [
+      "5 years experience",
+      "3 work experiences",
+      "React & Next.js"
+    ]
+  },
+  "experience": {
+    "eyebrow": "Career path",
+    "title": "Work experience",
+    "description": "Roles, responsibilities and technologies from my professional journey."
+  },
+  "projects": {
+    "eyebrow": "Selected work",
+    "title": "Featured projects",
+    "description": "A closer look at products and experiences I have helped build.",
+    "vpn": "You may need a VPN to access this project.",
+    "visit": "View project",
+    "placeholder": "Replace the project URL in the data file."
+  },
+  "skills": {
+    "eyebrow": "My toolbox",
+    "title": "Skills & technologies",
+    "description": "Technologies I have used across real-world projects."
+  },
+  "education": {
+    "eyebrow": "Always learning",
+    "title": "Education & courses",
+    "description": "Academic background and additional learning."
+  },
+  "testimonials": {
+    "eyebrow": "Collaboration & trust",
+    "title": "Kind words from others",
+    "description": "Authentic client and colleague feedback can be added after approval."
+  },
+  "contact": {
+    "eyebrow": "Let’s connect",
+    "title": "Have an idea? Let’s talk.",
+    "description": "Reach out about collaborations, opportunities or a product you are building.",
+    "email": "Send an email",
+    "phone": "Call me",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "text": "Designed and built with care",
+    "top": "Back to top"
+  }
+}
