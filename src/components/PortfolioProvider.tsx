@@ -1,12 +1,20 @@
 "use client";
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
-import fa from "@/messages/fa.json";
 import en from "@/messages/en.json";
+import fa from "@/messages/fa.json";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
 type Lang = "fa" | "en";
 type Theme = "dark" | "light";
+type direction = "rtl" | "ltr";
 type Messages = typeof fa;
-type ContextValue = { lang: Lang; theme: Theme; dir: "rtl" | "ltr"; t: Messages; setLang: (v: Lang) => void; toggleTheme: () => void };
+type ContextValue = {
+  lang: Lang;
+  theme: Theme;
+  dir: direction;
+  t: Messages;
+  setLang: (v: Lang) => void;
+  toggleTheme: () => void;
+};
 const Context = createContext<ContextValue | null>(null);
 
 export function PortfolioProvider({ children }: { children: React.ReactNode }) {
@@ -26,12 +34,23 @@ export function PortfolioProvider({ children }: { children: React.ReactNode }) {
     localStorage.setItem("portfolio-theme", theme);
   }, [lang, theme]);
   const setLang = (v: Lang) => setLangState(v);
-  const toggleTheme = () => setTheme(v => v === "dark" ? "light" : "dark");
-  const value = useMemo(() => ({ lang, theme, dir: lang === "fa" ? "rtl" : "ltr", t: (lang === "fa" ? fa : en) as Messages, setLang, toggleTheme }), [lang, theme]);
+  const toggleTheme = () => setTheme((v) => (v === "dark" ? "light" : "dark"));
+  const value = useMemo(
+    () => ({
+      lang,
+      theme,
+      dir: (lang === "fa" ? "rtl" : "ltr") as direction,
+      t: (lang === "fa" ? fa : en) as Messages,
+      setLang,
+      toggleTheme,
+    }),
+    [lang, theme],
+  );
   return <Context.Provider value={value}>{children}</Context.Provider>;
 }
 export function usePortfolio() {
   const value = useContext(Context);
-  if (!value) throw new Error("usePortfolio must be used inside PortfolioProvider");
+  if (!value)
+    throw new Error("usePortfolio must be used inside PortfolioProvider");
   return value;
 }
